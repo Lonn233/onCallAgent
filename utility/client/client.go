@@ -119,7 +119,7 @@ var fields = []*entity.Field{
 		PrimaryKey: true,
 	},
 	{
-		Name:     "vector", // 确保字段名匹配
+		Name:     "vector",
 		DataType: entity.FieldTypeBinaryVector,
 		TypeParams: map[string]string{
 			"dim": "65536",
@@ -134,6 +134,9 @@ var fields = []*entity.Field{
 	},
 	{
 		Name:     "metadata",
-		DataType: entity.FieldTypeJSON,
+		DataType: entity.FieldTypeVarChar, // ✅ 改为 VarChar
+		TypeParams: map[string]string{
+			"max_length": "4096",
+		},
 	},
 }

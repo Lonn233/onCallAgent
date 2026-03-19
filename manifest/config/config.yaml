@@ -20,9 +20,9 @@ ds_quick_chat_model:
   model: "deepseek-v3-1-terminus"
 
 doubao_embedding_model:
-  api_key: "0d303574-21c9-4946-88d2-142d0253a539"
+  api_key: "sk-1498a279c7cc47fa8d90f9ec5ba0bcb4"
   base_url: "https://ark.cn-beijing.volces.com/api/v3"
-  model: "doubao-embedding-text-240715"
+  model: "text-embedding-v4"
 
 file_dir: "../../SuperBizAgent/internal/ai/cmd/knowledge_cmd/docs"
 cls_mcp_url: "https://mcp-api.tencent-cloud.com/sse/64c099d5050a3f74"

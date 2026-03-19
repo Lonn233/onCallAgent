@@ -23,6 +23,9 @@ func NewMilvusRetriever(ctx context.Context) (rtr retriever.Retriever, err error
 		Client:      cli,
 		Collection:  common.MilvusCollectionName,
 		VectorField: "vector",
+		//这里milvus说不允许接受output字段里包含content、metadata字段，
+		//metadata返回的应该是json字段，不能像id一样设置在这里，
+		//如果想要设置需要
 		OutputFields: []string{
 			"id",
 			"content",

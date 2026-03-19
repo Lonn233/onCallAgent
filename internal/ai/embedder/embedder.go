@@ -19,6 +19,7 @@ func DoubaoEmbedding(ctx context.Context) (eb embedding.Embedder, err error) {
 		return nil, err
 	}
 	dim := 2048
+	//dashscope是一个专门为阿里模型使用的包，所以为了适配这里，我把模型换成了阿里的embedding
 	embedder, err := dashscope.NewEmbedder(ctx, &dashscope.EmbeddingConfig{
 		Model:      model.String(),
 		APIKey:     api_key.String(),
